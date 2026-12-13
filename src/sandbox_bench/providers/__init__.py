@@ -9,6 +9,7 @@ from .docker_image import DockerImageProvider
 from .microvm import MicroVMProvider
 from .vmvm import VMVMProvider
 from .blaxel import BlaxelProvider
+from .bead import BeadProvider
 
 __all__ = [
     "E2BProvider",
@@ -20,4 +21,5 @@ __all__ = [
     "MicroVMProvider",
     "VMVMProvider",
     "BlaxelProvider",
+    "BeadProvider",
 ]

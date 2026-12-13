@@ -19,6 +19,7 @@ AI agents are the new power users. They don't read your UI — they parse your d
 | [Modal](https://modal.com) | Container | Supported |
 | [CodeSandbox](https://codesandbox.io) | Docker | Supported |
 | [Fly.io Machines](https://fly.io) | Firecracker | Supported |
+| [bead](https://bead.run) | Linux microVM | Supported |
 | VMVM | microVM (Meta internal) | Supported |
 | Docker Image | Local container | Supported |
 | MicroVM | Local microVM | Supported |
@@ -80,7 +81,7 @@ pip install sandbox-bench
 # Or install from source
 git clone https://github.com/zkwentz/sandbox-bench.git
 cd sandbox-bench
-pip install -e ".[e2b,daytona,modal]"
+pip install -e ".[e2b,daytona,modal,bead]"
 
 # List available providers and suites
 sandbox-bench list
@@ -91,6 +92,7 @@ sandbox-bench run --all
 
 # Run against a specific provider
 sandbox-bench run -p e2b
+sandbox-bench run -p bead
 
 # Run specific suites
 sandbox-bench run -p e2b -s competitive -s swe
@@ -109,8 +111,12 @@ sandbox-bench run --all -n 5
 
 Set API keys via environment variables:
 
+Set `BEAD_API_KEY` to run the bead provider. It uses the public E2B-compatible API at `bead.run` and the command and file operations documented at https://docs.bead.run/e2b-compatibility.
+
+
 ```bash
 export E2B_API_KEY="..."
+export BEAD_API_KEY="..."
 export DAYTONA_API_KEY="..."
 export MODAL_TOKEN_ID="..."
 export MODAL_TOKEN_SECRET="..."

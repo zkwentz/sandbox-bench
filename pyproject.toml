@@ -27,6 +27,7 @@ dependencies = [
 
 [project.optional-dependencies]
 e2b = ["e2b>=0.17.0"]
+bead = ["e2b>=2.67.1"]
 daytona = ["daytona-sdk>=0.1.0"]
 modal = ["modal>=0.60.0"]
 codesandbox = ["websockets>=13.0", "msgpack>=1.0.0"]
