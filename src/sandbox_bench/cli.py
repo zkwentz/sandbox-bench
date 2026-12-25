@@ -37,6 +37,8 @@ def load_api_keys(env_file: str | None = None) -> Dict[str, str]:
         "vmvm": os.environ.get("VMVM_TENANT_ID", ""),
         # Blaxel
         "blaxel": os.environ.get("BL_API_KEY", ""),
+        # Cathedral
+        "cathedral": os.environ.get("CATHEDRAL_API_KEY", ""),
     }
 
 
