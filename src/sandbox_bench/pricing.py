@@ -12,6 +12,7 @@ PROVIDER_RATES: dict[str, float] = {
     "microvm": 0.0,        # Local, no cost
     "vmvm": 0.0,           # Meta internal, no external cost
     "blaxel": 0.000139,    # ~$0.50/hr  (blaxel.ai/pricing)
+    "cathedral": 0.0000028,  # ~$0.01/hr (cathedral.computer/docs/pricing, sealed-2x4)
 }
 
 # Default rate when a provider is not in the table

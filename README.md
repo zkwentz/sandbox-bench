@@ -19,6 +19,7 @@ AI agents are the new power users. They don't read your UI — they parse your d
 | [Modal](https://modal.com) | Container | Supported |
 | [CodeSandbox](https://codesandbox.io) | Docker | Supported |
 | [Fly.io Machines](https://fly.io) | Firecracker | Supported |
+| [Cathedral](https://cathedral.computer) | AMD SEV-SNP confidential sandbox | Supported |
 | VMVM | microVM (Meta internal) | Supported |
 | Docker Image | Local container | Supported |
 | MicroVM | Local microVM | Supported |
@@ -116,6 +117,7 @@ export MODAL_TOKEN_ID="..."
 export MODAL_TOKEN_SECRET="..."
 export CODESANDBOX_API_KEY="..."
 export FLY_API_TOKEN="..."
+export CATHEDRAL_API_KEY="..."
 ```
 
 Or use a `.env` file:
